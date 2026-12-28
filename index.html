@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAKEL® — Materiales que inspiran</title>
+<meta name="description" content="Placas de plástico reciclado de 1000 × 1000 mm, prensadas en Rafaela. Vendemos placas a fabricantes y desarrollamos piezas, muebles y espacios a medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="bk-root" style="--vh: min(100vh, 1000px); overflow-x: clip; font-family: 'Helvetica Neue', Helvetica, 'Inter Tight', Arial, sans-serif; color: #000000; background: #ffffff; min-width: 0">
+
+<div id="bk-lens" aria-hidden="true" style="position: fixed; left: 0; top: 0; z-index: 40; width: 100px; height: 100px; border-radius: 50%; pointer-events: none; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(5px) saturate(170%); -webkit-backdrop-filter: blur(5px) saturate(170%); background: radial-gradient(circle at 30% 25%, rgba(255,255,255,0.38), rgba(255,255,255,0.08) 72%); border: 1px solid rgba(255,255,255,0.55); box-sizing: border-box; box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), 0 12px 32px rgba(0,0,0,0.22); color: #ffffff; text-shadow: 0 1px 8px rgba(0,0,0,0.35); font-size: 13px; font-weight: 500; text-transform: uppercase; transform: translate(-200px, -200px) scale(0); transition: transform .6s cubic-bezier(.22,1,.36,1)">Ver</div>
+
+<div style="position: sticky; top: 0; z-index: 30; height: 0; mix-blend-mode: var(--hd-blend)">
+<header style="position: absolute; top: 0; left: 0; right: 0; padding: 0 32px; color: var(--hd-fg); transition: color .5s">
+<div style="display: flex; justify-content: flex-end">
+<nav class="util" aria-label="Secundaria" style="display: flex; gap: 20px; align-items: center; padding: 8px 18px; border-radius: 0 0 14px 14px; background: var(--hd-util); backdrop-filter: blur(15px); font-size: 12px; transition: background .5s">
+<a href="#material" style="text-decoration: none">Material</a>
+<a href="#proyectos" style="text-decoration: none">Obras</a>
+<a href="#sistema" style="text-decoration: none">Sistema</a>
+<a href="#ficha" style="text-decoration: none">Ficha técnica</a>
+<a href="#herramientas" style="text-decoration: none">Herramientas</a>
+<a href="#taller" style="text-decoration: none">Taller</a>
+<a href="#equipo" style="text-decoration: none">Equipo</a>
+<span aria-hidden="true" style="opacity: .5">|</span>
+<span>ES</span>
+</nav>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 0">
+<a href="#top" aria-label="Bakel, inicio" class="mv" style="font-size: 30px; font-weight: 900; letter-spacing: -0.03em; text-decoration: none; line-height: 1; transform-origin: 0 50%; transform: var(--hd-logo); transition: transform .8s cubic-bezier(.65,0,.35,1)">BAKEL®</a>
+<nav class="inav" aria-label="Industrias" style="display: flex; gap: 8px">
+<a href="#industrias" style="padding: 9px 14px; border-radius: 999px; background: var(--hd-pill); backdrop-filter: blur(15px); font-size: 12px; font-weight: 500; text-transform: uppercase; text-decoration: none; transition: background .5s">Arquitectura</a>
+<a href="#industrias" style="padding: 9px 14px; border-radius: 999px; background: var(--hd-pill); backdrop-filter: blur(15px); font-size: 12px; font-weight: 500; text-transform: uppercase; text-decoration: none; transition: background .5s">Interiorismo</a>
+<a href="#industrias" style="padding: 9px 14px; border-radius: 999px; background: var(--hd-pill); backdrop-filter: blur(15px); font-size: 12px; font-weight: 500; text-transform: uppercase; text-decoration: none; transition: background .5s">Fabricantes</a>
+<a href="#industrias" style="padding: 9px 14px; border-radius: 999px; background: var(--hd-pill); backdrop-filter: blur(15px); font-size: 12px; font-weight: 500; text-transform: uppercase; text-decoration: none; transition: background .5s">Marcas</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="#contacto" style="padding: 9px 16px; border-radius: 999px; background: var(--hd-fg); color: var(--hd-inv); font-size: 12px; font-weight: 500; text-transform: uppercase; text-decoration: none; transition: background .5s, color .5s">Pedir muestra</a>
+<button type="button" aria-label="Abrir menú" style="width: 44px; height: 44px; border: none; background: transparent; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 1h22M0 13h22" stroke="currentColor" stroke-width="1.6"></path></svg></button>
+</div>
+</div>
+</header>
+</div>
+
+<section id="top" style="position: sticky; top: 0; z-index: 0; height: var(--vh); min-height: 560px; overflow: hidden; background: #ffffff">
+<div id="bk-hero-media" style="position: absolute; inset: 0; overflow: hidden; background: #ECE8E1; color: #111111; transform-origin: 50% 50%; will-change: transform; display: flex; align-items: center; justify-content: center">
+<canvas id="bk-plate" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<div id="bk-light" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; background: radial-gradient(circle 360px at var(--mx, 50%) var(--my, 42%), rgba(255,255,255,0.95), rgba(255,255,255,0) 70%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 52% 40% at 50% 52%, rgba(236,232,225,0.82), rgba(236,232,225,0) 100%)"></div>
+<div style="position: relative; width: 100%; padding: 120px 24px 80px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<span class="glass" style="padding: 9px 16px; border-radius: 999px; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em">Blanco 80 · Negro 15 · Rojo 5 · 1000 × 1000 × 15 mm</span>
+<h1 aria-label="Materiales que inspiran" style="position: relative; width: 100%; margin: 0; height: calc(1.76em + 0.06em); font-size: clamp(44px, 9.2vw, 144px); line-height: 0.88; font-weight: 900; text-transform: uppercase; letter-spacing: -0.025em">
+<span class="bk-ph" data-k="0" aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 0.06em"><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="0" style="display: block; transform: translateY(0)">Materiales</span></span><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="1" style="display: block; transform: translateY(0)">que inspiran</span></span></span>
+<span class="bk-ph" data-k="1" aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 0.06em"><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="0" style="display: block; transform: translateY(140%)">Plástico</span></span><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="1" style="display: block; transform: translateY(140%)">recuperado</span></span></span>
+<span class="bk-ph" data-k="2" aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 0.06em"><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="0" style="display: block; transform: translateY(140%)">Tu mezcla,</span></span><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="1" style="display: block; transform: translateY(140%)">en cada lote</span></span></span>
+<span class="bk-ph" data-k="3" aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 0.06em"><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="0" style="display: block; transform: translateY(140%)">Del taller</span></span><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="1" style="display: block; transform: translateY(140%)">a tu obra</span></span></span>
+<span class="bk-ph" data-k="4" aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 0.06em"><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="0" style="display: block; transform: translateY(140%)">Hecho</span></span><span style="display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; white-space: nowrap"><span class="mv bk-ln" data-j="1" style="display: block; transform: translateY(140%)">en Rafaela</span></span></span>
+</h1>
+<p style="margin: 0; max-width: 560px; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.4; font-weight: 500">Esta placa la acabamos de generar para vos. La trama sale de cómo se distribuye el material bajo presión y calor; la mezcla la definís vos y se repite en cada lote.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
+<a href="#contacto" style="padding: 15px 22px; border-radius: 999px; background: #111111; color: #ffffff; font-size: 13px; font-weight: 500; text-transform: uppercase; text-decoration: none">Pedir muestra real</a>
+<a href="#ficha" class="glass" style="padding: 14px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; text-transform: uppercase; color: #111111; text-decoration: none">Ver ficha técnica</a>
+</div>
+</div>
+<span style="position: absolute; right: 24px; bottom: 20px; font-size: 11px; color: #3A3835">Trama generada · ilustrativa</span>
+</div>
+</section>
+
+<section id="material" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 120px 32px 120px; box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">El material</p>
+<h2 class="up" style="margin: 0; font-size: clamp(32px, 4.4vw, 64px); line-height: 1.04; font-weight: 500; letter-spacing: -0.015em; max-width: 1180px">Recuperamos plástico de origen industrial y lo transformamos en placas, productos y espacios.</h2>
+<div class="up" style="margin-top: 48px; max-width: 620px">
+<p style="margin: 0; font-size: 19px; line-height: 1.5">Placa de 1000 × 1000 mm prensada en Rafaela. Vendemos placas a fabricantes y desarrollamos piezas, muebles y espacios a medida.</p>
+<a href="#ficha" class="tb" style="margin-top: 28px; font-size: 14px">Ver ficha técnica</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 24px; margin-top: 120px; text-align: center">
+<div class="up"><div style="width: 88px; height: 88px; margin: 0 auto 18px; border: 1.5px solid #000; border-radius: 50%; box-sizing: border-box; position: relative"><div style="position: absolute; inset: 22px; border: 1.5px solid #000; border-radius: 4px"></div></div><p style="margin: 0; font-size: 21px; font-weight: 500">1000 × 1000 mm</p><p style="margin: 6px 0 0; font-size: 12px; text-transform: uppercase; color: #5C5C5C">Formato</p></div>
+<div class="up"><div style="width: 88px; height: 88px; margin: 0 auto 18px; border: 1.5px solid #000; border-radius: 50%; box-sizing: border-box; position: relative"><div style="position: absolute; left: 18px; right: 18px; top: 38px; height: 10px; border: 1.5px solid #000; border-radius: 3px"></div></div><p style="margin: 0; font-size: 21px; font-weight: 500">10–15 mm</p><p style="margin: 6px 0 0; font-size: 12px; text-transform: uppercase; color: #5C5C5C">Espesor · <span style="color: #A4441C">[A confirmar]</span></p></div>
+<div class="up"><div style="width: 88px; height: 88px; margin: 0 auto 18px; border: 1.5px solid #000; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500">kg</div><p style="margin: 0; font-size: 21px; font-weight: 500">~15 kg</p><p style="margin: 6px 0 0; font-size: 12px; text-transform: uppercase; color: #5C5C5C">Peso en 15 mm</p></div>
+<div class="up"><div class="chips" style="width: 88px; height: 88px; margin: 0 auto 18px; border: 1.5px solid #000; border-radius: 50%; box-sizing: border-box; background-color: #E8E5E0"></div><p style="margin: 0; font-size: 21px; font-weight: 500">Producción estandarizada</p><p style="margin: 6px 0 0; font-size: 12px; text-transform: uppercase; color: #5C5C5C">Mismo formato y espesor en cada lote</p></div>
+<div class="up"><div style="width: 88px; height: 88px; margin: 0 auto 18px; border: 1.5px solid #000; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500">CNC</div><p style="margin: 0; font-size: 21px; font-weight: 500">Producción propia</p><p style="margin: 6px 0 0; font-size: 12px; text-transform: uppercase; color: #5C5C5C">Rafaela, Santa Fe</p></div>
+</div>
+</div>
+</section>
+
+<section id="proyectos" style="position: relative; z-index: 1; background: #1A1918">
+<div style="position: sticky; top: 0; z-index: 0; height: var(--vh); overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 24px; box-sizing: border-box; color: #ffffff">
+<div class="slot chipsd" style="position: absolute; inset: 0; background-color: #3A3733; display: flex; align-items: flex-end; justify-content: flex-end; padding: 20px 24px; font-size: 12px; color: #ffffff" data-img="img/obras-fondo.jpg">Foto de una placa Bakel (fondo)<img src="img/obras-fondo.jpg" alt="Placa BAKEL de fondo" loading="lazy" onerror="this.remove()"></div>
+<div style="position: absolute; inset: 0; background: rgba(0,0,0,0.35); pointer-events: none"></div>
+<p style="position: relative; margin: 0 0 32px; font-size: 14px; font-weight: 500; text-transform: uppercase">Obras</p>
+<h2 style="position: relative; margin: 0; font-size: clamp(40px, 6.2vw, 92px); line-height: 0.92; font-weight: 900; text-transform: uppercase">En obra</h2>
+<p style="position: relative; margin: 28px 0 0; max-width: 560px; font-size: 19px; line-height: 1.45">Cuatro proyectos con placa BAKEL</p>
+</div>
+<div id="bk-obras" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: 0 32px 160px; box-sizing: border-box">
+
+<div id="bk-card-0" class="glassd" style="position: sticky; top: 112px; height: calc(var(--vh) - 148px); min-height: 460px; margin-bottom: 120px; color: #ffffff; border-radius: 28px; padding: 16px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px; overflow: hidden; transform-origin: 50% 50%; will-change: transform">
+<div class="slot chips" style="width: 100%; height: 100%; min-height: 240px; border-radius: 18px; background-color: #CFCAC2; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; font-size: 12px" data-img="img/obra-1.jpg">Foto obra 1<img src="img/obra-1.jpg" alt="Obra 1" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; padding: 16px 16px 8px 0; gap: 24px">
+<span></span>
+<div><p style="margin: 0 0 16px; font-size: 15px; font-weight: 500; text-transform: uppercase">[Cliente] · Baño completo</p><h3 style="margin: 0; font-size: clamp(30px, 3.4vw, 50px); line-height: 0.95; font-weight: 900; text-transform: uppercase">Revestir un baño entero con plástico reciclado</h3></div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 500"><span>01 / 04</span><a href="#proyectos" class="tb">Todas las obras</a></div>
+</div>
+<div id="bk-ov-0" style="position: absolute; inset: 0; background: #1A1918; opacity: 0; pointer-events: none"></div>
+</div>
+
+<div id="bk-card-1" class="glassd" style="position: sticky; top: 112px; height: calc(var(--vh) - 148px); min-height: 460px; margin-bottom: 120px; color: #ffffff; border-radius: 28px; padding: 16px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px; overflow: hidden; transform-origin: 50% 50%; will-change: transform">
+<div class="slot chips" style="width: 100%; height: 100%; min-height: 240px; border-radius: 18px; background-color: #B9B3AA; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; font-size: 12px" data-img="img/obra-2.jpg">Foto obra 2<img src="img/obra-2.jpg" alt="Obra 2" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; padding: 16px 16px 8px 0; gap: 24px">
+<span></span>
+<div><p style="margin: 0 0 16px; font-size: 15px; font-weight: 500; text-transform: uppercase">[Local] · Gastronomía</p><h3 style="margin: 0; font-size: clamp(30px, 3.4vw, 50px); line-height: 0.95; font-weight: 900; text-transform: uppercase">Equipar un local gastronómico con mobiliario a medida</h3></div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 500"><span>02 / 04</span><a href="#proyectos" class="tb">Todas las obras</a></div>
+</div>
+<div id="bk-ov-1" style="position: absolute; inset: 0; background: #1A1918; opacity: 0; pointer-events: none"></div>
+</div>
+
+<div id="bk-card-2" class="glassd" style="position: sticky; top: 112px; height: calc(var(--vh) - 148px); min-height: 460px; margin-bottom: 120px; color: #ffffff; border-radius: 28px; padding: 16px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px; overflow: hidden; transform-origin: 50% 50%; will-change: transform">
+<div class="slot chips" style="width: 100%; height: 100%; min-height: 240px; border-radius: 18px; background-color: #A8A39C; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; font-size: 12px" data-img="img/obra-3.jpg">Foto obra 3<img src="img/obra-3.jpg" alt="Obra 3" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; padding: 16px 16px 8px 0; gap: 24px">
+<span></span>
+<div><p style="margin: 0 0 16px; font-size: 15px; font-weight: 500; text-transform: uppercase">[Marca] · Señalética</p><h3 style="margin: 0; font-size: clamp(30px, 3.4vw, 50px); line-height: 0.95; font-weight: 900; text-transform: uppercase">Hacer la señalética de una marca con placa reciclada</h3></div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 500"><span>03 / 04</span><a href="#proyectos" class="tb">Todas las obras</a></div>
+</div>
+<div id="bk-ov-2" style="position: absolute; inset: 0; background: #1A1918; opacity: 0; pointer-events: none"></div>
+</div>
+
+<div id="bk-card-3" class="glassd" style="position: sticky; top: 112px; height: calc(var(--vh) - 148px); min-height: 460px; color: #ffffff; border-radius: 28px; padding: 16px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px; overflow: hidden; transform-origin: 50% 50%; will-change: transform">
+<div class="slot chips" style="width: 100%; height: 100%; min-height: 240px; border-radius: 18px; background-color: #96918A; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; font-size: 12px" data-img="img/obra-4.jpg">Foto obra 4<img src="img/obra-4.jpg" alt="Obra 4" loading="lazy" onerror="this.remove()"></div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; padding: 16px 16px 8px 0; gap: 24px">
+<span></span>
+<div><p style="margin: 0 0 16px; font-size: 15px; font-weight: 500; text-transform: uppercase">[Fabricante] · Mobiliario</p><h3 style="margin: 0; font-size: clamp(30px, 3.4vw, 50px); line-height: 0.95; font-weight: 900; text-transform: uppercase">Hacer una serie de muebles con placa de 1 × 1</h3></div>
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 500"><span>04 / 04</span><a href="#proyectos" class="tb">Todas las obras</a></div>
+</div>
+<div id="bk-ov-3" style="position: absolute; inset: 0; background: #1A1918; opacity: 0; pointer-events: none"></div>
+</div>
+
+</div>
+</section>
+
+<section id="industrias" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+<div><p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Para quién</p><h2 class="up" style="margin: 0; font-size: clamp(40px, 4.6vw, 66px); line-height: 0.95; font-weight: 900; text-transform: uppercase">Cuatro formas<br>de usar Bakel</h2></div>
+<p style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.5">Mesas · Asientos · Mesadas · Revestimientos · Estanterías · Señalética · Objetos</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 16px">
+<a href="#contacto" class="tile wipe" style="position: relative; display: block; aspect-ratio: 16 / 10; border-radius: 24px; color: #ffffff; text-decoration: none; background: #2a2826">
+<div class="zoom" style="position: absolute; inset: 0"><div class="slot chips" style="position: absolute; inset: 0; background-color: #8F8A83; display: flex; align-items: flex-start; justify-content: flex-end; padding: 16px; font-size: 12px; color: #ffffff" data-img="img/industria-arquitectura.jpg">Foto arquitectura<img src="img/industria-arquitectura.jpg" alt="Arquitectura con placa BAKEL" loading="lazy" onerror="this.remove()"></div></div>
+<div class="glassd" style="position: absolute; left: 16px; right: 16px; bottom: 16px; border-radius: 18px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span><span style="display: block; font-size: clamp(28px, 2.8vw, 42px); font-weight: 500; line-height: 1">Arquitectura</span><span style="display: block; margin-top: 8px; font-size: 15px">Revestimientos, baños y espacios completos</span></span><span class="go" style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; color: #000; display: flex; align-items: center; justify-content: center; flex-shrink: 0">→</span></div>
+</a>
+<a href="#contacto" class="tile wipe" style="position: relative; display: block; aspect-ratio: 16 / 10; border-radius: 24px; color: #ffffff; text-decoration: none; background: #2a2826">
+<div class="zoom" style="position: absolute; inset: 0"><div class="slot chips" style="position: absolute; inset: 0; background-color: #A59C8F; display: flex; align-items: flex-start; justify-content: flex-end; padding: 16px; font-size: 12px; color: #ffffff" data-img="img/industria-interiorismo.jpg">Foto interiorismo<img src="img/industria-interiorismo.jpg" alt="Interiorismo con placa BAKEL" loading="lazy" onerror="this.remove()"></div></div>
+<div class="glassd" style="position: absolute; left: 16px; right: 16px; bottom: 16px; border-radius: 18px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span><span style="display: block; font-size: clamp(28px, 2.8vw, 42px); font-weight: 500; line-height: 1">Interiorismo</span><span style="display: block; margin-top: 8px; font-size: 15px">Gastronomía, retail y hotelería</span></span><span class="go" style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; color: #000; display: flex; align-items: center; justify-content: center; flex-shrink: 0">→</span></div>
+</a>
+<a href="#contacto" class="tile wipe" style="position: relative; display: block; aspect-ratio: 16 / 10; border-radius: 24px; color: #ffffff; text-decoration: none; background: #2a2826">
+<div class="zoom" style="position: absolute; inset: 0"><div class="slot chips" style="position: absolute; inset: 0; background-color: #6E6A65; display: flex; align-items: flex-start; justify-content: flex-end; padding: 16px; font-size: 12px; color: #ffffff" data-img="img/industria-fabricantes.jpg">Foto taller CNC<img src="img/industria-fabricantes.jpg" alt="Taller CNC con placa BAKEL" loading="lazy" onerror="this.remove()"></div></div>
+<div class="glassd" style="position: absolute; left: 16px; right: 16px; bottom: 16px; border-radius: 18px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span><span style="display: block; font-size: clamp(28px, 2.8vw, 42px); font-weight: 500; line-height: 1">Fabricantes</span><span style="display: block; margin-top: 8px; font-size: 15px">Placa en volumen y piezas técnicas</span></span><span class="go" style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; color: #000; display: flex; align-items: center; justify-content: center; flex-shrink: 0">→</span></div>
+</a>
+<a href="#contacto" class="tile wipe" style="position: relative; display: block; aspect-ratio: 16 / 10; border-radius: 24px; color: #ffffff; text-decoration: none; background: #2a2826">
+<div class="zoom" style="position: absolute; inset: 0"><div class="slot chips" style="position: absolute; inset: 0; background-color: #7D7B78; display: flex; align-items: flex-start; justify-content: flex-end; padding: 16px; font-size: 12px; color: #ffffff" data-img="img/industria-marcas.jpg">Foto señalética<img src="img/industria-marcas.jpg" alt="Señalética con placa BAKEL" loading="lazy" onerror="this.remove()"></div></div>
+<div class="glassd" style="position: absolute; left: 16px; right: 16px; bottom: 16px; border-radius: 18px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span><span style="display: block; font-size: clamp(28px, 2.8vw, 42px); font-weight: 500; line-height: 1">Marcas</span><span style="display: block; margin-top: 8px; font-size: 15px">Señalética, exhibidores y objetos</span></span><span class="go" style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; color: #000; display: flex; align-items: center; justify-content: center; flex-shrink: 0">→</span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section id="servicios" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 32px 120px; box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Qué hacemos</p>
+<h2 class="up" style="margin: 0; font-size: clamp(44px, 6.4vw, 92px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Del plano<br>a la pieza</h2>
+<p class="up" style="margin: 28px 0 0; max-width: 1040px; font-size: clamp(22px, 2.5vw, 36px); line-height: 1.18; font-weight: 500">No solo fabricamos el material: lo pensamos con vos. Diseñamos, ingenierizamos y mecanizamos piezas, muebles y espacios a medida.</p>
+<div class="wipe" style="margin-top: 72px; border-radius: 28px; aspect-ratio: 16 / 8"><div class="slot chips" style="position: absolute; inset: 0; background-color: #C9C3BA; display: flex; align-items: flex-end; padding: 16px; font-size: 12px" data-img="img/servicios.jpg">Foto del taller o de un mueble en uso<img src="img/servicios.jpg" alt="Taller BAKEL" loading="lazy" onerror="this.remove()"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px 32px; padding: 48px 0; border-bottom: 1px solid #DDDDDD">
+<h3 style="margin: 0; font-size: clamp(32px, 3.2vw, 46px); font-weight: 500">Diseño</h3>
+<div><p style="margin: 0; font-size: 20px; line-height: 1.4; font-weight: 500; max-width: 520px">Piezas, muebles y espacios a medida: del plano a la producción con CNC.</p><a href="#contacto" class="tb" style="margin-top: 20px; font-size: 13px">Ver más</a></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px 32px; padding: 48px 0">
+<h3 style="margin: 0; font-size: clamp(32px, 3.2vw, 46px); font-weight: 500">Consultoría</h3>
+<div><p style="margin: 0; font-size: 20px; line-height: 1.4; font-weight: 500; max-width: 520px">Te ayudamos a especificar el material: espesores, uniones, terminaciones y cuántas placas necesita tu proyecto.</p><a href="#contacto" class="tb" style="margin-top: 20px; font-size: 13px">Ver más</a></div>
+</div>
+</div>
+</section>
+
+<section id="sistema" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 32px 120px; box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Cómo trabajamos</p>
+<h2 class="up" style="margin: 0; font-size: clamp(44px, 6.4vw, 92px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Sistema de<br>diseño ágil</h2>
+<p class="up" style="margin: 28px 0 0; max-width: 1040px; font-size: clamp(22px, 2.5vw, 36px); line-height: 1.18; font-weight: 500">Del archivo digital al producto terminado, en el mismo taller. Iteramos entre diseño, impresión 3D y corte hasta que la pieza funciona.</p>
+<div style="margin-top: 72px; overflow-x: auto; padding-bottom: 8px">
+<div style="min-width: 980px">
+<div style="position: relative; height: 56px">
+<div aria-hidden="true" style="position: absolute; left: 10%; right: 30%; top: 22px; height: 22px; border: 1.5px dashed #8A857D; border-bottom: none; border-radius: 12px 12px 0 0"></div>
+<svg aria-hidden="true" width="12" height="10" viewBox="0 0 12 10" style="position: absolute; left: calc(10% - 6px); top: 42px"><path d="M0 0 L12 0 L6 10 Z" fill="#8A857D"></path></svg>
+<span class="glass" style="position: absolute; left: 40%; top: 8px; translate: -50% 0; padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap; background-color: #ffffff">Itera · asistido por IA</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px">
+<div class="wipe" style="aspect-ratio: 11 / 16; border-radius: 20px; background: #F2EFEA; "><img src="img/pasos/paso-01.jpg" alt="Plano digital de las piezas de un banquito" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="wipe" style="aspect-ratio: 11 / 16; border-radius: 20px; background: #F2EFEA; "><img src="img/pasos/paso-02.jpg" alt="Modelo del banquito impreso en 3D" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="wipe" style="aspect-ratio: 11 / 16; border-radius: 20px; background: #F2EFEA; "><img src="img/pasos/paso-03.jpg" alt="Fresadora CNC cortando una placa Bakel" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="wipe" style="aspect-ratio: 11 / 16; border-radius: 20px; background: #F2EFEA; "><img src="img/pasos/paso-04.jpg" alt="Piezas prototipo cortadas en placa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="wipe" style="aspect-ratio: 11 / 16; border-radius: 20px; background: #F2EFEA; box-shadow: 0 0 0 2px #111111;"><img src="img/pasos/paso-05.jpg" alt="Banquito terminado en placa Bakel" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+</div>
+<div aria-hidden="true" style="position: relative; height: 44px">
+<div style="position: absolute; left: 10%; right: 10%; top: 21px; height: 2px; background: #111111"></div>
+<div style="position: absolute; left: calc(10% - 7px); top: 15px; width: 14px; height: 14px; border-radius: 50%; background: #111111"></div>
+<div style="position: absolute; left: calc(30% - 7px); top: 15px; width: 14px; height: 14px; border-radius: 50%; background: #111111"></div>
+<div style="position: absolute; left: calc(50% - 7px); top: 15px; width: 14px; height: 14px; border-radius: 50%; background: #111111"></div>
+<div style="position: absolute; left: calc(70% - 7px); top: 15px; width: 14px; height: 14px; border-radius: 50%; background: #111111"></div>
+<div style="position: absolute; left: calc(90% - 11px); top: 11px; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; border: 2.5px solid #111111; box-sizing: border-box"></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px">
+<div><p style="margin: 0 0 6px; font-size: 13px; font-weight: 500">01</p><p style="margin: 0; font-size: 20px; font-weight: 500">Diseño digital</p></div>
+<div><p style="margin: 0 0 6px; font-size: 13px; font-weight: 500">02</p><p style="margin: 0; font-size: 20px; font-weight: 500">Impresión 3D</p></div>
+<div><p style="margin: 0 0 6px; font-size: 13px; font-weight: 500">03</p><p style="margin: 0; font-size: 20px; font-weight: 500">Corte CNC</p></div>
+<div><p style="margin: 0 0 6px; font-size: 13px; font-weight: 500">04</p><p style="margin: 0; font-size: 20px; font-weight: 500">Prototipo</p></div>
+<div><p style="margin: 0 0 6px; font-size: 13px; font-weight: 500">=</p><p style="margin: 0; font-size: 20px; font-weight: 500">Producto</p></div>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px; margin-top: 72px">
+<div class="chips" style="background-color: #E2DCD2; border-radius: 28px; padding: 16px">
+<div class="glass" style="border-radius: 20px; padding: 28px; height: 100%; box-sizing: border-box">
+<p style="margin: 0 0 32px; font-size: 13px; font-weight: 500; text-transform: uppercase">Plástico</p>
+<h3 style="margin: 0 0 20px; font-size: clamp(30px, 3vw, 42px); font-weight: 500">Placa BAKEL</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 9px 14px; border-radius: 999px; background: #111111; color: #ffffff; font-size: 13px; font-weight: 500">Prensado</span><span style="padding: 9px 14px; border-radius: 999px; background: #111111; color: #ffffff; font-size: 13px; font-weight: 500">Corte CNC</span><span style="padding: 9px 14px; border-radius: 999px; background: #111111; color: #ffffff; font-size: 13px; font-weight: 500">Fresado CNC</span></div>
+</div>
+</div>
+<div style="background: #161616; color: #ffffff; border-radius: 28px; padding: 16px">
+<div class="glassd" style="border-radius: 20px; padding: 28px; height: 100%; box-sizing: border-box">
+<p style="margin: 0 0 32px; font-size: 13px; font-weight: 500; text-transform: uppercase">Metal · como complemento</p>
+<h3 style="margin: 0 0 20px; font-size: clamp(30px, 3vw, 42px); font-weight: 500">Estructuras y detalles</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 9px 14px; border-radius: 999px; background: #ffffff; color: #111111; font-size: 13px; font-weight: 500">Corte láser</span><span style="padding: 9px 14px; border-radius: 999px; background: #ffffff; color: #111111; font-size: 13px; font-weight: 500">Plegado</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="ficha" style="position: relative; z-index: 1; background: #ffffff; padding: 0 16px">
+<div class="chips" style="max-width: 1408px; margin: 0 auto; background-color: #E2DCD2; border-radius: 32px; padding: clamp(56px, 7vw, 104px) clamp(20px, 3vw, 40px); box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Ficha técnica</p>
+<h2 class="up" style="margin: 0; font-size: clamp(40px, 5.2vw, 76px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Lo que se pregunta<br>antes de especificar</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 56px; align-items: flex-start">
+<div class="glass" style="flex: 2 1 560px; min-width: 0; border-radius: 24px; padding: 8px 4px; overflow-x: auto">
+<table class="ft" style="width: 100%">
+<thead><tr><th scope="col" style="width: 36%">Propiedad</th><th scope="col" style="width: 64%">Valor</th></tr></thead>
+<tbody>
+<tr><th scope="row">Formato</th><td>1000 × 1000 mm</td></tr>
+<tr><th scope="row">Espesor</th><td>10–15 mm <span style="color: #A4441C">[A confirmar]</span></td></tr>
+<tr><th scope="row">Peso</th><td>≈ 15 kg por placa de 15 mm</td></tr>
+<tr><th scope="row">Material</th><td>Polietileno de alta densidad y polipropileno <span style="color: #A4441C">[A confirmar]</span></td></tr>
+<tr><th scope="row">Origen</th><td>Plástico reciclado de origen industrial, trazable por lote</td></tr>
+<tr><th scope="row">Proceso</th><td>Prensado en caliente a 180–200 °C y enfriado controlado</td></tr>
+<tr><th scope="row">Mecanizado</th><td>Corte, fresado CNC, perforado y atornillado <span style="color: #A4441C">[A confirmar]</span></td></tr>
+<tr><th scope="row">Humedad e intemperie</th><td>Resistente al agua y al sol, según el fabricante <span style="color: #A4441C">[Ensayos a confirmar]</span></td></tr>
+<tr><th scope="row">Terminación</th><td>Trama generada por la distribución del material durante el prensado</td></tr>
+</tbody>
+</table>
+</div>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px; min-width: 0">
+<div style="background: rgba(17,17,17,0.86); backdrop-filter: blur(22px); color: #ffffff; border-radius: 24px; padding: 28px; border: 1px solid rgba(255,255,255,0.12)">
+<p style="margin: 0 0 18px; font-size: 13px; font-weight: 500; text-transform: uppercase">Lo que no hace</p>
+<p style="margin: 0 0 10px; font-size: 17px; line-height: 1.4">Contacto con alimentos: <span style="color: #F0B39B">[A confirmar]</span></p>
+<p style="margin: 0 0 10px; font-size: 17px; line-height: 1.4">Comportamiento al fuego: <span style="color: #F0B39B">[A confirmar]</span></p>
+<p style="margin: 0; font-size: 17px; line-height: 1.4">Uso estructural: <span style="color: #F0B39B">[A confirmar]</span></p>
+</div>
+<div class="glass" style="border-radius: 24px; padding: 28px">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 500; text-transform: uppercase">Ficha completa</p>
+<p style="margin: 0 0 20px; font-size: 17px; line-height: 1.4">Para tu legajo de obra, en PDF.</p>
+<a href="#ficha" style="display: inline-flex; padding: 13px 20px; border-radius: 999px; background: #111111; color: #ffffff; font-size: 13px; font-weight: 500; text-transform: uppercase; text-decoration: none">Descargar PDF · [a cargar]</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="herramientas" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Herramientas</p>
+<h2 class="up" style="margin: 0; font-size: clamp(44px, 6.4vw, 92px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Proyectá<br>con Bakel</h2>
+<p class="up" style="margin: 28px 0 0; max-width: 900px; font-size: clamp(22px, 2.5vw, 36px); line-height: 1.18; font-weight: 500">Herramientas para pasar de la idea a las placas. La primera ya está disponible.</p>
+<div class="up" style="margin-top: 64px; background: #ECE7E0; border-radius: 28px; padding: clamp(20px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px; align-items: start">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px"><span style="font-size: 13px; font-weight: 500; text-transform: uppercase">01 · Generador de mezcla</span><span style="padding: 7px 12px; border-radius: 999px; background: #111111; color: #ffffff; font-size: 11px; font-weight: 500; text-transform: uppercase">Disponible</span></div>
+<div style="position: relative; aspect-ratio: 1 / 1; border-radius: 20px; overflow: hidden; background: #E7E2DA">
+<canvas id="bk-gen" aria-label="Vista ilustrativa de una placa con la mezcla elegida" role="img" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<span class="glass" style="position: absolute; left: 14px; bottom: 14px; padding: 8px 12px; border-radius: 999px; font-size: 11px; font-weight: 500; text-transform: uppercase">1000 × 1000 × 15 mm · vista ilustrativa</span>
+</div>
+</div>
+<div>
+<h3 style="margin: 0 0 12px; font-size: clamp(32px, 3.2vw, 46px); font-weight: 500">Armá tu mezcla</h3>
+<p style="margin: 0 0 28px; font-size: 18px; line-height: 1.45; max-width: 520px">Definí qué porcentaje de cada color lleva la placa. La mezcla se repite igual en cada lote; la trama la da el prensado.</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label style="display: flex; align-items: center; gap: 14px; padding: 8px 12px; border-radius: 14px; background: rgba(255,255,255,0.55)">
+<span aria-hidden="true" style="width: 26px; height: 26px; border-radius: 50%; background: #F4F1EA; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.15); flex-shrink: 0"></span>
+<span style="flex: 1; font-size: 16px; font-weight: 500">Blanco</span>
+<input type="number" min="0" max="100" step="1" value="80" data-i="0" class="bk-pct" aria-label="Porcentaje de Blanco" style="width: 64px; padding: 8px 10px; border: 1px solid rgba(0,0,0,0.18); border-radius: 10px; background: #ffffff; font: inherit; font-size: 16px; text-align: right">
+<span style="font-size: 15px; width: 14px">%</span>
+</label>
+<label style="display: flex; align-items: center; gap: 14px; padding: 8px 12px; border-radius: 14px; background: rgba(255,255,255,0.55)">
+<span aria-hidden="true" style="width: 26px; height: 26px; border-radius: 50%; background: #232220; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.15); flex-shrink: 0"></span>
+<span style="flex: 1; font-size: 16px; font-weight: 500">Negro</span>
+<input type="number" min="0" max="100" step="1" value="15" data-i="1" class="bk-pct" aria-label="Porcentaje de Negro" style="width: 64px; padding: 8px 10px; border: 1px solid rgba(0,0,0,0.18); border-radius: 10px; background: #ffffff; font: inherit; font-size: 16px; text-align: right">
+<span style="font-size: 15px; width: 14px">%</span>
+</label>
+<label style="display: flex; align-items: center; gap: 14px; padding: 8px 12px; border-radius: 14px; background: rgba(255,255,255,0.55)">
+<span aria-hidden="true" style="width: 26px; height: 26px; border-radius: 50%; background: #B3262A; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.15); flex-shrink: 0"></span>
+<span style="flex: 1; font-size: 16px; font-weight: 500">Rojo</span>
+<input type="number" min="0" max="100" step="1" value="5" data-i="2" class="bk-pct" aria-label="Porcentaje de Rojo" style="width: 64px; padding: 8px 10px; border: 1px solid rgba(0,0,0,0.18); border-radius: 10px; background: #ffffff; font: inherit; font-size: 16px; text-align: right">
+<span style="font-size: 15px; width: 14px">%</span>
+</label>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; font-weight: 500; color: #3A3835" id="bk-total">Total: 100 %</p>
+<div class="glass" style="margin-top: 20px; border-radius: 20px; padding: 20px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; background-color: #F7F5F1">
+<div><p style="margin: 0 0 6px; font-size: 12px; font-weight: 500; text-transform: uppercase">Tu mezcla · para el pedido</p><p style="margin: 0; font-size: 20px; font-weight: 600"><span id="bk-code">80 % blanco · 15 % negro · 5 % rojo</span></p></div>
+<button type="button" id="bk-copy" style="padding: 12px 18px; border: none; border-radius: 999px; background: #111111; color: #ffffff; font: inherit; font-size: 12px; font-weight: 500; text-transform: uppercase; cursor: pointer">Copiar mezcla</button>
+</div>
+<a href="#contacto" class="tb" style="margin-top: 20px; font-size: 13px">Pedir muestra de esta mezcla</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px; margin-top: 16px">
+<div class="up" style="background: #161616; color: #ffffff; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 28px; min-height: 480px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><span style="font-size: 13px; font-weight: 500; text-transform: uppercase">02 · Cotizador</span><span class="glassd" style="padding: 7px 12px; border-radius: 999px; font-size: 11px; font-weight: 500; text-transform: uppercase">Próximamente</span></div>
+<svg viewBox="0 0 320 160" role="img" aria-label="Piezas acomodadas sobre placas de 1 por 1 metro" style="width: 100%; max-width: 420px; height: auto"><g fill="none" stroke="#6F6B66" stroke-width="1.5"><rect x="2" y="2" width="150" height="150" rx="6"></rect><rect x="168" y="2" width="150" height="150" rx="6"></rect></g><g fill="#E4DED4"><rect x="12" y="12" width="84" height="40" rx="4"></rect><rect x="12" y="60" width="84" height="40" rx="4"></rect><rect x="104" y="12" width="38" height="130" rx="4"></rect><rect x="12" y="108" width="84" height="34" rx="4"></rect><rect x="178" y="12" width="130" height="40" rx="4"></rect><rect x="178" y="60" width="60" height="60" rx="4"></rect></g></svg>
+<div style="margin-top: auto"><h3 style="margin: 0 0 12px; font-size: clamp(32px, 3.2vw, 46px); font-weight: 500">Cotizador</h3><p style="margin: 0; max-width: 460px; font-size: 18px; line-height: 1.45; color: #D9D5CE">Subí el plano de tu proyecto en SVG y te decimos cuántas placas necesitás y cuánto sale.</p><a href="#contacto" class="tb" style="margin-top: 20px; font-size: 13px">Avisame cuando esté</a></div>
+</div>
+<div class="up" style="background: #ECE7E0; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 28px; min-height: 480px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><span style="font-size: 13px; font-weight: 500; text-transform: uppercase">03 · Diseñador de muebles</span><span class="glass" style="padding: 7px 12px; border-radius: 999px; font-size: 11px; font-weight: 500; text-transform: uppercase">Próximamente</span></div>
+<svg viewBox="0 0 320 160" role="img" aria-label="Boceto de un mueble armado con placas" style="width: 100%; max-width: 420px; height: auto"><g fill="none" stroke="#1A1918" stroke-width="1.5" stroke-linejoin="round"><path d="M60 40 L160 10 L260 40 L160 70 Z"></path><path d="M60 40 L60 130 L160 160 L160 70"></path><path d="M260 40 L260 130 L160 160"></path><path d="M60 85 L160 115 L260 85"></path></g></svg>
+<div style="margin-top: auto"><h3 style="margin: 0 0 12px; font-size: clamp(32px, 3.2vw, 46px); font-weight: 500">Diseñador de muebles</h3><p style="margin: 0; max-width: 460px; font-size: 18px; line-height: 1.45">Armá tu mueble con placas Bakel y mirá cómo queda antes de pedirlo.</p><a href="#contacto" class="tb" style="margin-top: 20px; font-size: 13px">Avisame cuando esté</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="taller" style="position: relative; z-index: 1; background: #ffffff; padding: 0 16px">
+<div style="max-width: 1408px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box; background: #000000; color: #ffffff; border-radius: 32px">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">El taller</p>
+<h2 class="up" style="margin: 0; font-size: clamp(44px, 6.4vw, 92px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Hecho en Rafaela,<br>con máquina propia</h2>
+<p class="up" style="margin: 28px 0 0; max-width: 1040px; font-size: clamp(22px, 2.5vw, 36px); line-height: 1.18; font-weight: 500">No encontramos la máquina que necesitábamos, así que la diseñamos. Nuestra prensa transforma el plástico recuperado por calor y presión, sin resinas, en una placa plana y estable.</p>
+<div class="glassd" style="margin-top: 64px; border-radius: 28px; padding: clamp(28px, 4vw, 48px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div><p style="margin: 0 0 12px; font-size: 13px; font-weight: 500; text-transform: uppercase">Desde que arrancamos</p><span id="bk-kg" style="display: block; font-size: clamp(36px, 5vw, 72px); line-height: 0.9; font-weight: 900; letter-spacing: -0.03em">[A confirmar]</span></div>
+<p style="margin: 0; max-width: 360px; font-size: 20px; line-height: 1.35; font-weight: 500">kilos de plástico que no fueron a enterramiento y hoy son placas.</p>
+</div>
+<div class="wipe" style="margin-top: 16px; border-radius: 28px; aspect-ratio: 16 / 8">
+<div class="slot chipsd" style="position: absolute; inset: 0; background-color: #2E2C2A; display: flex; align-items: flex-end; padding: 16px; font-size: 12px; color: #ffffff" data-img="img/taller-prensa.jpg">Video de la prensa<img src="img/taller-prensa.jpg" alt="Prensa del taller BAKEL" loading="lazy" onerror="this.remove()"></div>
+<button type="button" aria-label="Reproducir video" class="glassd" style="position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 100px; height: 100px; border-radius: 50%; color: #ffffff; font: inherit; font-size: 13px; font-weight: 500; text-transform: uppercase; cursor: pointer; z-index: 3">Play</button>
+</div>
+<ol style="list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+<li class="glassd" style="border-radius: 22px; padding: 24px"><p style="margin: 0 0 28px; font-size: 13px; font-weight: 500">01</p><p style="margin: 0 0 8px; font-size: 24px; font-weight: 500">Recuperación</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CCCCCC">Plástico industrial de origen conocido.</p></li>
+<li class="glassd" style="border-radius: 22px; padding: 24px"><p style="margin: 0 0 28px; font-size: 13px; font-weight: 500">02</p><p style="margin: 0 0 8px; font-size: 24px; font-weight: 500">Triturado</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CCCCCC">Escamas que definen la mezcla de color.</p></li>
+<li class="glassd" style="border-radius: 22px; padding: 24px"><p style="margin: 0 0 28px; font-size: 13px; font-weight: 500">03</p><p style="margin: 0 0 8px; font-size: 24px; font-weight: 500">Prensado</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CCCCCC">180–200 °C en prensa de diseño propio.</p></li>
+<li class="glassd" style="border-radius: 22px; padding: 24px"><p style="margin: 0 0 28px; font-size: 13px; font-weight: 500">04</p><p style="margin: 0 0 8px; font-size: 24px; font-weight: 500">Enfriado</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CCCCCC">Controlado, para que salga plana.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="equipo" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Equipo</p>
+<h2 class="up" style="margin: 0; font-size: clamp(44px, 6.4vw, 92px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Quiénes somos</h2>
+<p class="up" style="margin: 28px 0 0; max-width: 1040px; font-size: clamp(22px, 2.5vw, 36px); line-height: 1.18; font-weight: 500">El nombre viene de Leo Baekeland, que en 1907 inventó el primer plástico sintético. Somos un equipo chico en Rafaela que hace lo contrario: le da una segunda vida al plástico.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); gap: 16px; margin-top: 72px; align-items: start">
+<div class="up"><div class="slot chips" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; background-color: #D6D1CA; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; font-size: 12px" data-img="img/equipo-1.jpg">Retrato<img src="img/equipo-1.jpg" alt="Retrato del equipo" loading="lazy" onerror="this.remove()"></div><p style="margin: 14px 0 2px; font-size: 18px; font-weight: 500">Gerónimo Pedrotti</p><p style="margin: 0; font-size: 13px; text-transform: uppercase; color: #5C5C5C">[Rol]</p></div>
+<div class="up"><div class="slot chips" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; background-color: #CBC5BD; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; font-size: 12px" data-img="img/equipo-2.jpg">Retrato<img src="img/equipo-2.jpg" alt="Retrato del equipo" loading="lazy" onerror="this.remove()"></div><p style="margin: 14px 0 2px; font-size: 18px; font-weight: 500">Juan Guntern</p><p style="margin: 0; font-size: 13px; text-transform: uppercase; color: #5C5C5C">[Rol]</p></div>
+<div class="up"><div class="slot chips" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; background-color: #D6D1CA; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; font-size: 12px" data-img="img/equipo-3.jpg">Retrato<img src="img/equipo-3.jpg" alt="Retrato del equipo" loading="lazy" onerror="this.remove()"></div><p style="margin: 14px 0 2px; font-size: 18px; font-weight: 500">[Nombre]</p><p style="margin: 0; font-size: 13px; text-transform: uppercase; color: #5C5C5C">[Rol]</p></div>
+<div class="up"><div class="slot chips" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; background-color: #CBC5BD; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; font-size: 12px" data-img="img/equipo-4.jpg">Retrato<img src="img/equipo-4.jpg" alt="Retrato del equipo" loading="lazy" onerror="this.remove()"></div><p style="margin: 14px 0 2px; font-size: 18px; font-weight: 500">[Nombre]</p><p style="margin: 0; font-size: 13px; text-transform: uppercase; color: #5C5C5C">[Rol]</p></div>
+<div class="up"><div class="slot chips" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; background-color: #D6D1CA; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; font-size: 12px" data-img="img/equipo-5.jpg">Retrato<img src="img/equipo-5.jpg" alt="Retrato del equipo" loading="lazy" onerror="this.remove()"></div><p style="margin: 14px 0 2px; font-size: 18px; font-weight: 500">[Nombre]</p><p style="margin: 0; font-size: 13px; text-transform: uppercase; color: #5C5C5C">[Rol]</p></div>
+</div>
+</div>
+</section>
+
+<section id="contacto" style="position: relative; z-index: 1; background: #ffffff">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 32px 120px; box-sizing: border-box">
+<div class="chips" style="background-color: #E2DCD2; border-radius: 32px; padding: clamp(32px, 5vw, 72px) clamp(24px, 4vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 48px; align-items: start">
+<div class="up">
+<p style="margin: 0 0 24px; font-size: 14px; font-weight: 500; text-transform: uppercase">Contacto</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5vw, 72px); line-height: 0.92; font-weight: 900; text-transform: uppercase">Hablemos</h2>
+<p class="glass" style="margin: 24px 0 0; padding: 18px 22px; border-radius: 20px; font-size: clamp(19px, 1.8vw, 26px); line-height: 1.25; font-weight: 500; max-width: 520px">Escribinos por WhatsApp o pedí una muestra física para tocar el material antes de especificarlo.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px">
+<a href="#contacto" style="padding: 14px 22px; border-radius: 999px; background: #000000; color: #ffffff; font-size: 13px; font-weight: 500; text-transform: uppercase; text-decoration: none">WhatsApp [número]</a>
+<a href="#contacto" class="glass" style="padding: 13px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; text-transform: uppercase; text-decoration: none">[email]</a>
+</div>
+</div>
+<form aria-label="Pedir muestra" class="glass" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; border-radius: 24px; padding: 28px">
+<p style="grid-column: 1 / -1; margin: 0 0 4px; font-size: 14px; font-weight: 500; text-transform: uppercase">Pedir muestra</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; text-transform: uppercase">Nombre<input type="text" style="padding: 10px 0; border: none; border-bottom: 1px solid #000; background: transparent; font: inherit; font-size: 16px; text-transform: none"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; text-transform: uppercase">Estudio / empresa<input type="text" style="padding: 10px 0; border: none; border-bottom: 1px solid #000; background: transparent; font: inherit; font-size: 16px; text-transform: none"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; text-transform: uppercase">Ciudad<input type="text" style="padding: 10px 0; border: none; border-bottom: 1px solid #000; background: transparent; font: inherit; font-size: 16px; text-transform: none"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; text-transform: uppercase">Rol<input type="text" style="padding: 10px 0; border: none; border-bottom: 1px solid #000; background: transparent; font: inherit; font-size: 16px; text-transform: none"></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; text-transform: uppercase">Dirección de envío<input type="text" style="padding: 10px 0; border: none; border-bottom: 1px solid #000; background: transparent; font: inherit; font-size: 16px; text-transform: none"></label>
+<button type="button" style="grid-column: 1 / -1; margin-top: 12px; padding: 15px; border: none; border-radius: 999px; background: #000000; color: #ffffff; font: inherit; font-size: 13px; font-weight: 500; text-transform: uppercase; cursor: pointer">Enviar pedido</button>
+</form>
+</div>
+</div>
+</section>
+
+<div style="position: relative; z-index: 1; background: #ffffff"><footer id="bk-footer" style="background: #000000; color: #ffffff; border-radius: 32px 32px 0 0">
+<div style="max-width: 1440px; margin: 0 auto; padding: 72px 32px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 48px">
+<div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px"><span style="font-size: 30px; font-weight: 900; letter-spacing: -0.03em">BAKEL®</span><span style="font-size: 15px; font-weight: 500; color: #CFCAC2">Materiales que inspiran</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 64px; font-size: 14px; line-height: 2.1; text-transform: uppercase">
+<div><a href="#industrias" style="display: block; text-decoration: none">Arquitectura</a><a href="#industrias" style="display: block; text-decoration: none">Interiorismo</a><a href="#industrias" style="display: block; text-decoration: none">Fabricantes</a><a href="#industrias" style="display: block; text-decoration: none">Marcas</a></div>
+<div><a href="#proyectos" style="display: block; text-decoration: none">Obras</a><a href="#ficha" style="display: block; text-decoration: none">Ficha técnica</a><a href="#taller" style="display: block; text-decoration: none">Taller</a><a href="#equipo" style="display: block; text-decoration: none">Equipo</a></div>
+<div><a href="https://www.instagram.com/bakel.lab/" style="display: block; text-decoration: none">Instagram</a><span style="display: block; text-transform: none">[email]</span><span style="display: block">Rafaela, Santa Fe</span></div>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; margin-top: 96px; font-size: 12px; color: #BBBBBB"><span>© 2026 Bakel</span><span>Placas de plástico reciclado · Argentina</span></div>
+</div>
+</footer></div>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
